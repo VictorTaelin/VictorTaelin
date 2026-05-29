@@ -38,6 +38,10 @@ Hi! I'm a programmer and founder of the [HigherOrderCO](https://higherorderco.co
 - [Rotating an 1D space with binary trees](https://gist.github.com/VictorTaelin/c672b5bd9e734bae63ac35c010be38ab): just a quick memo of this algorithm
 - [Theory: Equality on Recursive λ-Terms](https://gist.github.com/VictorTaelin/1af22e2c87f176da0e5ff8cd3430b04f): equality on expressions with fixed points
 
+## Prompts:
+
+- [Mini Termination Checker via Fold Generation](https://gist.github.com/VictorTaelin/676241eb4e290a006e5618f97b8a1c25): finding the legal recursive calls of a clause, without comparing sizes
+
 ## Announcements:
 
 - [Bend: Release Day](https://x.com/VictorTaelin/status/1791213162525524076)
