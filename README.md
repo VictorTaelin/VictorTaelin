@@ -21,6 +21,10 @@ Hi! I'm a programmer and founder of the [HigherOrderCO](https://higherorderco.co
 - [HVM: Automatic Deforestation](https://github.com/HigherOrderCO/HVM/issues/167#issuecomment-1314665474): β-Optimality gives fusion "for free"
 - [Kind: Conversion Checker](https://gist.github.com/VictorTaelin/3f748a46e95071e29462b1ac93c294c5): notes on Kind's equality algorithm
 
+## Prompts:
+
+- [Mini Termination Checker via Fold Generation](https://gist.github.com/VictorTaelin/676241eb4e290a006e5618f97b8a1c25): finding the legal recursive calls of a clause, without comparing sizes
+
 ## Research:
 
 - [GPT-4: Increase context via compression](https://gist.github.com/VictorTaelin/d293328f75291b23e203e9d9db9bd136): a meme-ish post that went viral
@@ -37,10 +41,6 @@ Hi! I'm a programmer and founder of the [HigherOrderCO](https://higherorderco.co
 - [HVM: Optimal Linear Context Passing](https://gist.github.com/VictorTaelin/fb798a5bd182f8c57dd302380f69777a): optimization tricks and pure mutable refs
 - [Rotating an 1D space with binary trees](https://gist.github.com/VictorTaelin/c672b5bd9e734bae63ac35c010be38ab): just a quick memo of this algorithm
 - [Theory: Equality on Recursive λ-Terms](https://gist.github.com/VictorTaelin/1af22e2c87f176da0e5ff8cd3430b04f): equality on expressions with fixed points
-
-## Prompts:
-
-- [Mini Termination Checker via Fold Generation](https://gist.github.com/VictorTaelin/676241eb4e290a006e5618f97b8a1c25): finding the legal recursive calls of a clause, without comparing sizes
 
 ## Announcements:
 
