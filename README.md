@@ -41,6 +41,7 @@ Hi! I'm a programmer and founder of the [HigherOrderCO](https://higherorderco.co
 - [HVM: Optimal Linear Context Passing](https://gist.github.com/VictorTaelin/fb798a5bd182f8c57dd302380f69777a): optimization tricks and pure mutable refs
 - [Rotating an 1D space with binary trees](https://gist.github.com/VictorTaelin/c672b5bd9e734bae63ac35c010be38ab): just a quick memo of this algorithm
 - [Theory: Equality on Recursive λ-Terms](https://gist.github.com/VictorTaelin/1af22e2c87f176da0e5ff8cd3430b04f): equality on expressions with fixed points
+- [Midpoint Trees: one type for numbers and vectors](https://gist.github.com/VictorTaelin/db5cb84b41ee07d65918a0f8fd91fdcd): numbers in [-1, 1] and vectors of them as a single 3-constructor ADT
 
 ## Announcements:
 
